@@ -1,6 +1,6 @@
 cask "d-streamy" do
-  version "2.0.4"
-  sha256 "4dc08f5e03fa6de871e9fdfa078696a7a9c74b3d6ed38e3110cbb5f8808177dc"
+  version "2.0.5"
+  sha256 "e7339dafae5bc8639348b609c3f28dc0230f487517029800e58957de461a8521"
 
   url "https://github.com/lkshrk/d-streamy/releases/download/v#{version}/D-Streamy-#{version}-macos-universal.zip"
   name "D-Streamy"
