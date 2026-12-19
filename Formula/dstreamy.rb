@@ -1,14 +1,14 @@
 class Dstreamy < Formula
   desc "Stream a window or display to a Discord voice channel"
   homepage "https://github.com/lkshrk/d-streamy"
-  version "2.0.5"
+  version "2.0.6"
 
   if Hardware::CPU.arm?
     url "https://github.com/lkshrk/d-streamy/releases/download/v#{version}/dstreamy-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "12357b11b9b8e27e621d24fb3dcd0e28762649bc1cbe38549bde18c50529ffa9"
+    sha256 "5c8f77c372c128345c8ed3533047698d458ac926036fcff0b292cbb1cb9f465f"
   else
     url "https://github.com/lkshrk/d-streamy/releases/download/v#{version}/dstreamy-#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "3affacefbe47d1f3bc5125ffce31fb8b43a106db3a7c517ed4e482238f6111eb"
+    sha256 "65dbb46de443db80874231e8b06379ecfdb190e5ef277dd970cd7800f47e1f13"
   end
 
   depends_on macos: :sonoma
